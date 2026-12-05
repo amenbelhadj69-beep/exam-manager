@@ -1,0 +1,33 @@
+﻿name: exam_manager_flutter
+description: Local exam preparation and correction application for professors (20-question MCQ, versions, PDF answer grids, QR + photo correction).
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3
+  sqflite_common_ffi: ^2.3.3   # lets the same code run on Windows desktop for testing
+  path: ^1.9.0
+  file_picker: ^8.1.2
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  image_picker: ^1.1.2
+  image: ^4.2.0          # photo decoding / processing for the answer-grid reader
+  zxing2: ^0.2.3         # pure-Dart QR code reader (identifies exam + version)
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

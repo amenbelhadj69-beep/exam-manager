@@ -1,0 +1,31 @@
+{
+  "title": "Sample QCM - Mobile development",
+  "subject": "Flutter & Dart",
+  "duration": 45,
+  "versionCount": 4,
+  "shuffleQuestions": true,
+  "correctionType": "strict",
+  "penalty": 0.25,
+  "questions": [
+    {"text": "Which language is used to write Flutter apps?", "options": ["Kotlin", "Dart", "Swift", "JavaScript"], "correctAnswers": ["B"]},
+    {"text": "Which widget has no mutable state?", "options": ["StatefulWidget", "StatelessWidget", "State", "Navigator"], "correctAnswers": ["B"]},
+    {"text": "Which method rebuilds a StatefulWidget?", "options": ["refresh()", "update()", "setState()", "build()"], "correctAnswers": ["C"]},
+    {"text": "Which file declares the dependencies of a Flutter project?", "options": ["build.gradle", "package.json", "pubspec.yaml", "main.dart"], "correctAnswers": ["C"]},
+    {"text": "Which widgets lay out children vertically?", "options": ["Column", "Row", "ListView", "Stack"], "correctAnswers": ["A", "C"]},
+    {"text": "What does 'hot reload' do?", "options": ["Restarts the phone", "Injects code changes while keeping the state", "Clears the database", "Builds a release APK"], "correctAnswers": ["B"]},
+    {"text": "Which keyword declares a value that can never change after compile time?", "options": ["var", "final", "const", "late"], "correctAnswers": ["C"]},
+    {"text": "Which package is used here to store data locally?", "options": ["sqflite", "http", "provider", "intl"], "correctAnswers": ["A"]},
+    {"text": "What is the entry point of a Dart program?", "options": ["start()", "main()", "run()", "init()"], "correctAnswers": ["B"]},
+    {"text": "Which widget gives a Material page structure (app bar, body...)?", "options": ["Container", "Scaffold", "Padding", "Center"], "correctAnswers": ["B"]},
+    {"text": "Which types are asynchronous in Dart?", "options": ["Future", "Stream", "List", "Map"], "correctAnswers": ["A", "B"]},
+    {"text": "Which keyword waits for a Future?", "options": ["wait", "await", "yield", "then"], "correctAnswers": ["B"]},
+    {"text": "Which widget makes its child scrollable?", "options": ["SingleChildScrollView", "SizedBox", "Expanded", "Align"], "correctAnswers": ["A"]},
+    {"text": "Which command creates a new Flutter project?", "options": ["flutter new", "flutter init", "flutter create", "dart start"], "correctAnswers": ["C"]},
+    {"text": "Which class pushes a new screen?", "options": ["Router", "Navigator", "Route", "Page"], "correctAnswers": ["B"]},
+    {"text": "Null safety: what does the '?' after a type mean?", "options": ["The value may be null", "The value is optional in JSON", "The value is constant", "Nothing"], "correctAnswers": ["A"]},
+    {"text": "Which widget takes the remaining space in a Row?", "options": ["Flexible", "Expanded", "Spacer", "Wrap"], "correctAnswers": ["A", "B", "C"]},
+    {"text": "Which build mode is used for publishing on the store?", "options": ["debug", "profile", "release", "test"], "correctAnswers": ["C"]},
+    {"text": "What is a 'Widget' in Flutter?", "options": ["A database table", "A description of part of the UI", "A native Android view", "A thread"], "correctAnswers": ["B"]},
+    {"text": "Which command downloads the packages of a project?", "options": ["flutter get", "flutter pub get", "dart install", "flutter fetch"], "correctAnswers": ["B"]}
+  ]
+}
